@@ -18,6 +18,7 @@ public class LambdaDemo {
     Add obj1 = (a,b)->{return (a+b);};
         System.out.println(obj1.add(10,5));
 
-
+        Add obj2 = (a,b)->(a%b);
+        System.out.println(obj2.add(10,3));
 }
 }
