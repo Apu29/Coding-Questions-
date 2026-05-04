@@ -58,5 +58,21 @@ public class Instagram_Questions {
 
         Character firstNonRepChar = strrMap.entrySet().stream().filter(i -> i.getValue() == 1).map(Map.Entry::getKey).findFirst().get();
         System.out.println(firstNonRepChar);
+
+
+        List<String> newList = Arrays.asList("cat","cat","dog");//2
+        List<String> newList1 = Arrays.asList("dog","dog","lion","tiger","tiger");//4
+
+        Map<String, Long> newList12 = newList1.stream().collect(Collectors.groupingBy(Function.identity(), Collectors.counting()));
+        System.out.println(newList12);
+        Map<String, Long> stringLongEntry1 = newList12.entrySet().stream().filter(i->i.getValue()>1).collect(Collectors.toMap(
+                Map.Entry::getKey,
+                Map.Entry::getValue
+        ));
+        System.out.println(stringLongEntry1);
+        long count = stringLongEntry1.values().stream().mapToLong(Long::longValue).sum();
+        System.out.println(count);
+
+
     }
 }
