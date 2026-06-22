@@ -300,6 +300,7 @@ public class Practise_04_09 {
         System.out.println();
 
         // 44. Frequency of each element in String list
+        // 44. Frequency of each element in String list
         List<String> stringFrequencyList = Arrays.asList("apple", "banana", "apple", "orange", "banana");
         Map<String, Long> stringFrequencyListMap = stringFrequencyList.stream().collect(Collectors.groupingBy(Function.identity(), Collectors.counting()));
         System.out.println(stringFrequencyListMap);
